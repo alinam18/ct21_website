@@ -1,0 +1,33 @@
+{% set L = 'en' if lang == 'en' else 'zh' %}
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h2 class="footer-heading">{{ site.footer.headings.search[L] }}</h2>
+      <form class="footer-search" action="#" role="search">
+        {# NOTE: original search behaviour unknown (likely built-in to the old
+           platform). Static placeholder until search approach is decided —
+           options: client-side (Pagefind/Lunr) or remove. #}
+        <input type="search" name="q" placeholder="{{ site.footer.searchPlaceholder[L] }}" aria-label="Search">
+        <button type="submit" aria-label="Search">&#128269;</button>
+      </form>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-heading">{{ site.footer.headings.contact[L] }}</h2>
+      <p class="footer-contact-lines">
+        Tel : {{ site.contact.tel }}<br>
+        Mobile: {{ site.contact.mobile }}<br>
+        WhatsApp: {{ site.contact.whatsapp }}<br>
+        Email: <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a><br>
+        Address: {{ site.contact.address[L] }}
+      </p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-heading">{{ site.footer.headings.follow[L] }}</h2>
+      <div class="footer-social">
+        <a class="social social-fb" href="{{ site.social.facebook }}" aria-label="Facebook">f</a>
+        <a class="social social-yt" href="{{ site.social.youtube }}" aria-label="YouTube">You<br>Tube</a>
+        <a class="social social-tw" href="{{ site.social.twitter }}" aria-label="Twitter">&#128038;</a>
+      </div>
+    </div>
+  </div>
+</footer>

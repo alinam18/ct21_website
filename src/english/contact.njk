@@ -1,0 +1,24 @@
+---
+layout: layouts/base.njk
+lang: en
+title: "Contact Us"
+altUrl: "/contact/"
+---
+<div class="container">
+  <h2 class="section-title">Contact Us</h2>
+
+  <div class="content-pending">
+    CONTENT PENDING — no screenshot of the Contact Us page was provided.
+    Send a full-page screenshot (desktop + mobile) and it will be rebuilt,
+    including any enquiry form (form fields will be wired to a Formspree
+    placeholder as agreed).
+  </div>
+
+  <p>
+    Tel : {{ site.contact.tel }}<br>
+    Mobile: {{ site.contact.mobile }}<br>
+    WhatsApp: {{ site.contact.whatsapp }}<br>
+    Email: <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a><br>
+    Address: {{ site.contact.address.en }}
+  </p>
+</div>

@@ -1,0 +1,143 @@
+---
+layout: layouts/base.njk
+lang: en
+title: "Home"
+altUrl: "/"
+---
+
+{# ===== HERO (carousel — one slide visible in screenshots) ================ #}
+<section class="hero" aria-label="Highlights">
+  <img src="/assets/img/Ct21_Loan_Cartoon.jpg"
+       alt="Century 21 Finance and Investment illustration — Home Loan Approved">
+  <div class="hero-dots"><span class="hero-dot"></span></div>
+  {# NOTE: original appears to be a carousel (dot indicator). Only one slide
+     was captured — if more slides exist, send screenshots and they'll be added. #}
+</section>
+
+<div class="container">
+
+  {# ===== HOT SPOT ========================================================= #}
+  <h2 class="section-title">Hot Spot</h2>
+  <div class="card-grid">
+    <a class="card" href="/english/news/home-loan/">
+      <div class="card-media"><img src="/assets/img/1-1P313163FI34.jpg" alt="Home Loan"></div>
+      <div class="card-title">Home Loan</div>
+    </a>
+    <a class="card" href="/english/news/2023-low-interest-rate-home-loan/">
+      <div class="card-media">
+        <div class="img-pending">IMAGE PENDING<br>(sunset harbour photo — not in supplied assets)</div>
+      </div>
+      <div class="card-title">2023 Low Interest Rate Home Loan</div>
+    </a>
+    <a class="card" href="/english/news/australian-residents-apply-home-loan-with-oversea-income/">
+      <div class="card-media"><img src="/assets/img/1-2103311G513959.jpg" alt="Loan Approved"></div>
+      <div class="card-title">Australian Residents Apply Home Loan with Oversea Income</div>
+    </a>
+  </div>
+
+  {# ===== LOANS FOR EVERY STAGE OF LIFE ==================================== #}
+  <h2 class="section-title">Loans for every stage of life</h2>
+  <img src="/assets/img/Fly_to_Sky_High_999.JPG"
+       alt="Century 21 illustration — characters flying a biplane">
+
+  {# ===== INTRO VIDEOS ===================================================== #}
+  <div class="video-box">
+    <div class="video-tabs" role="tablist">
+      <button class="video-tab" role="tab" aria-selected="false" data-video="zh">潮流介绍（普通话）</button>
+      <button class="video-tab is-active" role="tab" aria-selected="true" data-video="en">Century 21 Introduction</button>
+    </div>
+    <div class="video-frame">
+      {# VIDEO FILES PENDING: the original embeds two videos (EN one is 0:42).
+         Export the video files (or their URLs) and replace this placeholder
+         with: <video controls src="/assets/video/…"></video> #}
+      <div class="video-placeholder">
+        VIDEO PENDING — original page embeds two introduction videos
+        (Mandarin / English, ~0:42). Supply the video files or hosted URLs.
+      </div>
+    </div>
+  </div>
+
+  {# ===== LOAN CALCULATORS ================================================= #}
+  <p class="calc-intro">Use our loan calculators to estimate your monthly payments and compare loan options. It's quick,easy, and free!</p>
+  <div class="calc-wrap">
+    <ul class="calc-menu">
+      {% for c in calculators %}
+      <li{% if loop.first %} class="is-active"{% endif %}>{{ c }}</li>
+      {% endfor %}
+    </ul>
+    <div class="calc-embed">
+      {# CALCULATOR EMBED PENDING: the original uses a third-party calculator
+         widget (Borrowing Power / Stamp Duty / etc.) embedded via
+         iframe/script. That embed code isn't recoverable from screenshots.
+         Paste the provider's embed snippet here, or name the provider. #}
+      <div class="content-pending" style="margin:1.5rem;">
+        CALCULATOR WIDGET PENDING — third-party embed code required from the
+        original site / calculator provider account.
+      </div>
+    </div>
+  </div>
+
+  {# ===== OUR SERVICES ===================================================== #}
+  <h2 class="section-title">Our Services</h2>
+  <div class="card-grid cols-4">
+    <a class="card" href="/english/news/home-loan/">
+      <div class="card-media">
+        <div class="img-pending">IMAGE PENDING<br>(house illustration — not in supplied assets)</div>
+      </div>
+      <div class="card-title">Home Loan</div>
+    </a>
+    <a class="card" href="/english/news/refinance/">
+      <div class="card-media">
+        <div class="img-pending">IMAGE PENDING<br>(car illustration — not in supplied assets)</div>
+      </div>
+      <div class="card-title">Refinance</div>
+    </a>
+    <a class="card" href="/english/news/construction-loan/">
+      <div class="card-media">
+        <div class="img-pending">IMAGE PENDING<br>(line-art illustration — not in supplied assets)</div>
+      </div>
+      <div class="card-title">Construction Loan</div>
+    </a>
+    <a class="card" href="/english/contact/">
+      <div class="card-media">
+        <div class="img-pending">IMAGE PENDING<br>(briefcase icon — not in supplied assets)</div>
+      </div>
+      <div class="card-title">Ready to grow your loan?</div>
+    </a>
+  </div>
+
+  {# ===== TESTIMONY ======================================================== #}
+  <h2 class="section-title">Testimony</h2>
+  {% include "partials/testimony-cards.njk" %}
+  <div class="more-row"><a class="btn btn-dark" href="/english/testimony/">More</a></div>
+
+  {# ===== NEWS ============================================================= #}
+  <h2 class="section-title">News</h2>
+  <div class="news-grid">
+    <a class="card" href="/english/news/refinance/">
+      <div class="card-media"><img src="/assets/img/Ct21_Loan_Cartoon.jpg" alt="Refinance"></div>
+      <div class="card-title">Refinance</div>
+    </a>
+  </div>
+  <div class="more-row"><a class="btn btn-dark" href="/english/news/">More</a></div>
+
+  {# ===== CTA ============================================================== #}
+  <section class="cta">
+    <h2>Ready to grow your loan?</h2>
+    <p>Apply for your loan today. It only takes a few minutes.</p>
+    <a class="btn btn-dark" href="/english/contact/">Get started</a>
+  </section>
+
+</div>
+
+<script>
+  // Video tab switch (visual only until video files are supplied)
+  document.querySelectorAll('.video-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.video-tab').forEach(function (t) {
+        t.classList.remove('is-active'); t.setAttribute('aria-selected', 'false');
+      });
+      tab.classList.add('is-active'); tab.setAttribute('aria-selected', 'true');
+    });
+  });
+</script>

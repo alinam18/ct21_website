@@ -1,0 +1,25 @@
+{% set n = site.nav.en if lang == 'en' else site.nav.zh %}
+<header class="site-header">
+  <div class="site-nav-inner">
+    <a class="brand" href="{{ n.home }}">
+      {# ORIGINAL LOGO FILE PENDING — screenshot shows blue 潮流/Century21/投资 logo.
+         The supplied "unnamed.jpg" is the Student Service Centre logo (different
+         entity), so a text brand is used until the correct logo file arrives. #}
+      <span class="brand-mark">潮流 <em>Century 21</em> 投资</span>
+      <span class="brand-sub">Investment Pty Ltd</span>
+    </a>
+
+    <nav aria-label="Main">
+      <ul class="nav-list">
+        {% for item in n.items %}
+        <li><a class="nav-link{% if page.url == item.url %} is-active{% endif %}" href="{{ item.url }}">{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-dark" href="{{ n.contact.url }}">{{ n.contact.label }}</a>
+      <a class="lang-toggle" href="{{ altUrl or (site.nav.zh.home if lang == 'en' else site.nav.en.home) }}">{{ n.langToggle }}</a>
+    </div>
+  </div>
+</header>

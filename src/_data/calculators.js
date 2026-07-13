@@ -1,0 +1,21 @@
+// Calculator menu transcribed from the homepage screenshot sidebar.
+export default [
+  "Borrowing Power Calculator",
+  "Stamp Duty Calculator",
+  "Property Selling Cost Calculator",
+  "Property Buying Cost Calculator",
+  "Loan Repayment Calculator",
+  "How Long To Repay Calculator",
+  "Lump Sum Repayment Calculator",
+  "Australian Income Tax Calculator",
+  "Credit Card Calculator",
+  "Split Loan Calculator",
+  "Comparison Rate Calculator",
+  "Reverse Mortgage Calculator",
+  "Term Deposit Calculator",
+  "Home Loan Offset Calculator",
+  "Honeymoon Loan Calculator",
+  "Leasing Calculator",
+  "Loan Comparison Calculator",
+  "Budget Planner",
+];

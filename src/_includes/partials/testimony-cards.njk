@@ -1,0 +1,21 @@
+<div class="testimony-grid">
+  {% for t in testimonials %}
+  <div class="testimony-card">
+    <div class="testimony-photo">
+      {% if 'PENDING' in t.photo %}
+      <div class="img-pending" style="aspect-ratio:254/350;">PHOTO PENDING<br>({{ t.name }})</div>
+      {% else %}
+      <img src="{{ t.photo }}" alt="{{ t.name }}">
+      {% endif %}
+      <div class="testimony-meta">
+        <span class="testimony-name">{{ t.name }}</span>
+        <span class="testimony-date">{{ t.date }}</span>
+      </div>
+      <div class="testimony-excerpt">{{ t.text }}</div>
+    </div>
+    <div class="testimony-stars" aria-label="{{ t.stars }} out of 5 stars">
+      {%- for i in range(0, t.stars) -%}&#9733;{%- endfor -%}
+    </div>
+  </div>
+  {% endfor %}
+</div>

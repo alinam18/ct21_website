@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+lang: en
+title: "News"
+altUrl: "/news/"
+---
+<div class="container">
+  <h2 class="section-title">News</h2>
+  <div class="news-grid">
+    {% for post in collections.newsEn %}
+    <a class="card" href="{{ post.url }}">
+      <div class="card-media">
+        {% if post.data.thumb %}
+        <img src="{{ post.data.thumb }}" alt="">
+        {% else %}
+        <div class="img-pending">IMAGE PENDING<br>(thumbnail not in supplied assets)</div>
+        {% endif %}
+      </div>
+      <div class="card-title">{{ post.data.title }}</div>
+    </a>
+    {% endfor %}
+  </div>
+</div>

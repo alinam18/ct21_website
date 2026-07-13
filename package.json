@@ -1,0 +1,12 @@
+{
+  "name": "ct21-financing-site",
+  "version": "1.0.0",
+  "description": "Century 21 Finance and Investment Pty Ltd - financing site (static rebuild)",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}

@@ -1,0 +1,34 @@
+---
+layout: layouts/base.njk
+lang: en
+title: "Testimony"
+altUrl: "/testimony/"
+---
+<div class="container">
+
+  {# Featured testimony (as captured: Kevin, 5 stars, dated 2025-03-22) #}
+  {% set featured = testimonials[1] %}
+  <div class="testimony-detail">
+    <div>
+      <img src="{{ featured.photo }}" alt="{{ featured.name }}">
+    </div>
+    <div>
+      <h1>{{ featured.name }}</h1>
+      <div class="testimony-stars" style="text-align:left;" aria-label="{{ featured.stars }} out of 5 stars">
+        {%- for i in range(0, featured.stars) -%}&#9733;{%- endfor -%}
+      </div>
+      <div class="testimony-detail-date">{{ featured.detailDate }}</div>
+      <div class="testimony-quote">{{ featured.text }}</div>
+    </div>
+  </div>
+
+  <h2 class="section-title">Testimony</h2>
+  {% include "partials/testimony-cards.njk" %}
+
+  <div class="content-pending">
+    CONTENT PENDING — full testimonial texts for Benny Zhou, Jesse Leng and
+    Richard Yan (truncated in screenshots), Jesse Leng's photo, and whether
+    the featured spot rotates. Screenshots of each expanded testimonial will
+    complete this page.
+  </div>
+</div>
