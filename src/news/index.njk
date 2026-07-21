@@ -6,17 +6,12 @@ altUrl: "/english/news/"
 ---
 <div class="container">
   <h2 class="section-title">新闻</h2>
-  <div class="content-pending">
-    中文新闻列表待补充 — CONTENT PENDING. 中文 articles will be added as
-    markdown files under <code>src/news/posts/</code> once 中文 screenshots
-    are provided.
-  </div>
   <div class="news-grid">
     {% for post in collections.newsZh %}
     <a class="card" href="{{ post.url }}">
       <div class="card-media">
         {% if post.data.thumb %}<img src="{{ post.data.thumb }}" alt="">
-        {% else %}<div class="img-pending">IMAGE PENDING</div>{% endif %}
+        {% else %}<div class="img-pending">图片待补充</div>{% endif %}
       </div>
       <div class="card-title">{{ post.data.title }}</div>
     </a>

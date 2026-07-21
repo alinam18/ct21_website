@@ -5,10 +5,25 @@ title: "客户见证"
 altUrl: "/english/testimony/"
 ---
 <div class="container">
+  {% set featured = testimonials[1] %}
+  <div class="testimony-detail">
+    <div><img src="{{ featured.photo }}" alt="{{ featured.name }}"></div>
+    <div>
+      <h1>{{ featured.name }}</h1>
+      <div class="testimony-stars" style="text-align:left;" aria-label="{{ featured.stars }}/5">
+        {%- for i in range(0, featured.stars) -%}&#9733;{%- endfor -%}
+      </div>
+      <div class="testimony-detail-date">{{ featured.detailDate }}</div>
+      <div class="testimony-quote">{{ featured.text.zh }}</div>
+    </div>
+  </div>
+
   <h2 class="section-title">客户见证</h2>
+  {% include "partials/testimony-cards.njk" %}
+
   <div class="content-pending">
-    中文版内容待补充 — CONTENT PENDING. No screenshots of the 中文 version have
-    been provided yet. The page structure mirrors the English site; send
-    full-page 中文 screenshots and this page will be completed.
+    待补充 — Benny Zhou、Jesse Leng、Richard Yan 的完整见证文字（截图中被截断，
+    不能由 AI 代写）以及 Jesse Leng 的照片。另：中文见证文字目前为英文版翻译，
+    如原中文站有官方版本，请提供截图以替换。
   </div>
 </div>

@@ -1,3 +1,4 @@
+{% set L = 'en' if lang == 'en' else 'zh' %}
 <div class="testimony-grid">
   {% for t in testimonials %}
   <div class="testimony-card">
@@ -11,9 +12,9 @@
         <span class="testimony-name">{{ t.name }}</span>
         <span class="testimony-date">{{ t.date }}</span>
       </div>
-      <div class="testimony-excerpt">{{ t.text }}</div>
+      <div class="testimony-excerpt">{{ t.text[L] }}</div>
     </div>
-    <div class="testimony-stars" aria-label="{{ t.stars }} out of 5 stars">
+    <div class="testimony-stars" aria-label="{{ t.stars }}/5">
       {%- for i in range(0, t.stars) -%}&#9733;{%- endfor -%}
     </div>
   </div>

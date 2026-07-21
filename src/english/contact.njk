@@ -7,18 +7,30 @@ altUrl: "/contact/"
 <div class="container">
   <h2 class="section-title">Contact Us</h2>
 
-  <div class="content-pending">
-    CONTENT PENDING — no screenshot of the Contact Us page was provided.
-    Send a full-page screenshot (desktop + mobile) and it will be rebuilt,
-    including any enquiry form (form fields will be wired to a Formspree
-    placeholder as agreed).
-  </div>
+  {# NOTE: no screenshot of the original Contact page was provided — this
+     layout is a reasonable design, not a reproduction. Send a screenshot to
+     match the original exactly. #}
 
-  <p>
-    Tel : {{ site.contact.tel }}<br>
-    Mobile: {{ site.contact.mobile }}<br>
-    WhatsApp: {{ site.contact.whatsapp }}<br>
-    Email: <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a><br>
-    Address: {{ site.contact.address.en }}
-  </p>
+  <div class="about-grid">
+    <div>
+      <p>
+        Tel : {{ site.contact.tel }}<br>
+        Mobile: {{ site.contact.mobile }}<br>
+        WhatsApp: {{ site.contact.whatsapp }}<br>
+        Email: <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a><br>
+        Address: {{ site.contact.address.en }}
+      </p>
+    </div>
+    <div>
+      {# FORM BACKEND: replace YOUR_FORM_ID with your Formspree form ID
+         (free at formspree.io) — static sites need a form service. #}
+      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label class="calc-field"><span>Name</span><input type="text" name="name" required></label>
+        <label class="calc-field"><span>Phone</span><input type="tel" name="phone"></label>
+        <label class="calc-field"><span>Email</span><input type="email" name="email" required></label>
+        <label class="calc-field"><span>Message</span><textarea name="message" rows="5" required></textarea></label>
+        <p><button class="btn btn-dark" type="submit">Send enquiry</button></p>
+      </form>
+    </div>
+  </div>
 </div>

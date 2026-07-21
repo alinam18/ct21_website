@@ -4,11 +4,97 @@ lang: zh
 title: "首页"
 altUrl: "/english/"
 ---
+
+<section class="hero" aria-label="精选">
+  <img src="/assets/img/Ct21_Loan_Cartoon.jpg" alt="潮流 Century 21 金融投资插画 — 房贷获批">
+  <div class="hero-dots"><span class="hero-dot"></span></div>
+</section>
+
 <div class="container">
-  <h2 class="section-title">首页</h2>
-  <div class="content-pending">
-    中文版内容待补充 — CONTENT PENDING. No screenshots of the 中文 version have
-    been provided yet. The page structure mirrors the English site; send
-    full-page 中文 screenshots and this page will be completed.
+
+  <h2 class="section-title">热点</h2>
+  <div class="card-grid">
+    <a class="card" href="/news/home-loan/">
+      <div class="card-media"><img src="/assets/img/1-1P313163FI34.jpg" alt="住房贷款"></div>
+      <div class="card-title">住房贷款</div>
+    </a>
+    <a class="card" href="/news/2023-low-interest-rate-home-loan/">
+      <div class="card-media"><img src="/assets/img/Blue_Point.jpg" alt="悉尼海港"></div>
+      <div class="card-title">2023 低利率住房贷款</div>
+    </a>
+    <a class="card" href="/news/australian-residents-apply-home-loan-with-oversea-income/">
+      <div class="card-media"><img src="/assets/img/1-2103311G513959.jpg" alt="贷款获批"></div>
+      <div class="card-title">澳洲居民凭海外收入申请房贷</div>
+    </a>
   </div>
+
+  <h2 class="section-title">人生每个阶段的贷款</h2>
+  <img src="/assets/img/Fly_to_Sky_High_999.JPG" alt="潮流 Century 21 插画 — 乘坐双翼飞机的卡通形象">
+
+  <div class="video-box">
+    <div class="video-tabs" role="tablist">
+      <button class="video-tab is-active" role="tab" aria-selected="true">潮流介绍（普通话）</button>
+      <button class="video-tab" role="tab" aria-selected="false">Century 21 Introduction</button>
+    </div>
+    <div class="video-frame">
+      <div class="video-placeholder">
+        视频待补充 — 原网站嵌入两段介绍视频（普通话 / 英文，约 0:42）。请提供视频文件或链接。
+      </div>
+    </div>
+  </div>
+
+  <p class="calc-intro">使用我们的贷款计算器，估算每月还款额并比较不同贷款方案。快捷、简单、免费！</p>
+  <div class="calc-app" data-lang="zh"></div>
+
+  <h2 class="section-title">我们的服务</h2>
+  <div class="card-grid cols-4">
+    <a class="card" href="/news/home-loan/">
+      <div class="card-media"><img src="/assets/img/1-1P10G340580-L.jpg" alt="住房贷款"></div>
+      <div class="card-title">住房贷款</div>
+    </a>
+    <a class="card" href="/news/refinance/">
+      <div class="card-media"><img src="/assets/img/Ct21_Loan_Cartoon.jpg" alt="转贷"></div>
+      <div class="card-title">转贷</div>
+    </a>
+    <a class="card" href="/news/construction-loan/">
+      <div class="card-media"><img src="/assets/img/107-0763_IMG.JPG" alt="建筑贷款"></div>
+      <div class="card-title">建筑贷款</div>
+    </a>
+    <a class="card" href="/contact/">
+      <div class="card-media"><img src="/assets/img/Fly_to_Sky_High_999.JPG" alt="准备好扩展您的贷款了吗？"></div>
+      <div class="card-title">准备好扩展您的贷款了吗？</div>
+    </a>
+  </div>
+
+  <h2 class="section-title">客户见证</h2>
+  {% include "partials/testimony-cards.njk" %}
+  <div class="more-row"><a class="btn btn-dark" href="/testimony/">更多</a></div>
+
+  <h2 class="section-title">新闻</h2>
+  <div class="news-grid">
+    <a class="card" href="/news/refinance/">
+      <div class="card-media"><img src="/assets/img/Ct21_Loan_Cartoon.jpg" alt="转贷"></div>
+      <div class="card-title">转贷</div>
+    </a>
+  </div>
+  <div class="more-row"><a class="btn btn-dark" href="/news/">更多</a></div>
+
+  <section class="cta">
+    <h2>准备好扩展您的贷款了吗？</h2>
+    <p>立即申请您的贷款，只需几分钟。</p>
+    <a class="btn btn-dark" href="/contact/">立即开始</a>
+  </section>
+
 </div>
+
+<script src="/assets/js/calc.js" defer></script>
+<script>
+  document.querySelectorAll('.video-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.video-tab').forEach(function (t) {
+        t.classList.remove('is-active'); t.setAttribute('aria-selected', 'false');
+      });
+      tab.classList.add('is-active'); tab.setAttribute('aria-selected', 'true');
+    });
+  });
+</script>

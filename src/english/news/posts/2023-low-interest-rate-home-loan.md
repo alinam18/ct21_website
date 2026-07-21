@@ -2,16 +2,17 @@
 layout: layouts/base.njk
 lang: en
 title: "2023 Low Interest Rate Home Loan"
-date: 2023-01-01
-thumb: ""
-altUrl: "/news/"
+date: 2023-01-20
+thumb: "/assets/img/Blue_Point.jpg"
+altUrl: "/news/2023-low-interest-rate-home-loan/"
 ---
-<div class="container">
+<div class="container article">
 <h1>2023 Low Interest Rate Home Loan</h1>
-<div class="content-pending">
-ARTICLE BODY PENDING — only the title/thumbnail were visible on the News
-grid screenshot. Linked from Hot Spot. Thumbnail (sunset harbour) not in supplied assets. Open this article on the original site and send a
-full-page screenshot (or paste the text) to complete it. The date above is
-also a placeholder.
-</div>
+<!-- DRAFT COPY: body written from the title by the site rebuilder; the
+     original article text was not available. Review before publishing;
+     the date is a placeholder. -->
+
+<p>Even in a higher-rate environment, significant differences remain between lenders — often half a percentage point or more for equivalent borrowers. Finding the low end of that range is where we come in.</p>
+<p>Through our relationships with major banks and specialist lenders, we access discounted rates and cash rebate offers that aren't always advertised publicly, including attractive options for refinancers.</p>
+<p>Rates and offers change frequently. Contact us for today's best available home loan rates for your deposit size, property type and income situation.</p>
 </div>
